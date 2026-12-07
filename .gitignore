@@ -1,0 +1,13 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+.vs/
+.idea/
+
+*.sln
+*.suo
+
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
